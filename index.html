@@ -4,16 +4,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Jefin Jobi — Frontend Developer, UI/UX Designer, Full-Stack Web Craftsman, and Photographer based in Kochi, Kerala, India.">
-    <meta name="theme-color" content="#000000">
-    <title>Jefin Jobi | Portfolio</title>
+    <title>Jefin | Portfolio 2v</title>
     <link rel="icon" type="image/webp" href="assets/Logo 3v.webp">
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Anton&family=Aubrey&family=Caesar+Dressing&family=Inter:wght@400;500;600;700;800&family=Jockey+One&family=Montserrat:wght@700;800&family=Original+Surfer&family=Tac+One&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Aubrey&family=Caesar+Dressing&family=Gabriela&family=Inter:wght@400;600;800&family=Jockey+One&family=Montserrat:wght@700;800&family=Original+Surfer&family=Sofadi+One&family=Tac+One&family=Uncial+Antiqua&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
     <link href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" rel="stylesheet" />
@@ -21,11 +18,11 @@
 
 <body class="editorial-noir">
     <!-- Elevated Split Loader -->
-    <div id="loader" class="loader-overlay split-loader" role="status" aria-label="Loading portfolio">
+    <div id="loader" class="loader-overlay split-loader">
         <div class="split-loader-left">
             <div class="split-text-wrap">
                 <h1 class="split-name">JEFIN JOBI</h1>
-                <p class="split-role">FRONTEND DEVELOPER / DESIGNER / PHOTOGRAPHER</p>
+                <p class="split-role">FULL-STACK &amp; FRONTEND DEVELOPER / DESIGNER / PHOTOGRAPHER</p>
             </div>
 
             <div class="split-status-area">
@@ -34,7 +31,7 @@
                 </div>
 
                 <!-- Voice Assistant Wave Loader (Extended) -->
-                <div class="voice-wave-loader" aria-hidden="true">
+                <div class="voice-wave-loader">
                     <div class="wave-bar"></div>
                     <div class="wave-bar"></div>
                     <div class="wave-bar"></div>
@@ -62,28 +59,28 @@
 
         <div class="split-loader-right">
             <div class="split-cutout-wrap">
-                <img src="assets/Avatar3.webp" alt="Jefin Jobi" class="split-cutout" loading="eager">
+                <img src="assets/Avatar3.webp" alt="Jefin Jobi" class="split-cutout" loading="lazy">
                 <div class="cutout-backdrop"></div>
             </div>
         </div>
     </div>
 
+    <!-- Noise Texture Overlay -->
     <!-- Top Nav (Header) -->
     <header class="top-bar">
         <div class="top-bar-left">
-            <a href="#about" class="brand-mark label-text">Jefin Jobi<span class="top-red-square"
-                    aria-hidden="true"></span></a>
+            <span class="label-text" style="display: flex; align-items: center;">JEfin Jobi<span
+                    class="top-red-square"></span></span>
         </div>
         <div class="top-bar-right">
-            <div class="status-wrap" title="Available for opportunities">
-                <span class="status-dot" aria-hidden="true"></span>
+            <div class="status-wrap">
+                <span class="status-dot"></span>
                 <span class="label-text">BASED IN KOCHI, IND</span>
             </div>
 
-            <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle Dark/Light Mode"
-                title="Switch Theme">
+            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark/Light Mode">
                 <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    stroke-linecap="round" stroke-linejoin="round">
                     <circle cx="12" cy="12" r="5"></circle>
                     <line x1="12" y1="1" x2="12" y2="3"></line>
                     <line x1="12" y1="21" x2="12" y2="23"></line>
@@ -95,657 +92,644 @@
                     <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
                 </svg>
                 <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    stroke-linecap="round" stroke-linejoin="round">
                     <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
                 </svg>
             </button>
 
-            <span class="label-text time-tracker" id="clock" aria-label="Local time in Kochi">00:00:00</span>
+            <span class="label-text time-tracker" id="clock">00:00:00</span>
         </div>
     </header>
 
-    <main>
-        <!-- Hero Section -->
-        <section class="hero-section" id="about">
-            <div class="hero-bg-shapes" aria-hidden="true">
-                <div class="shape shape-1"></div>
-                <div class="shape shape-2"></div>
-                <div class="shape shape-3"></div>
-                <div class="shape shape-4"></div>
-                <div class="shape shape-5"></div>
-                <div class="shape shape-6"></div>
-            </div>
-            <div class="hero-image-wrapper" id="hero-parallax">
-                <img src="assets/avatar2.webp" alt="Jefin Moody Portrait" class="moody-portrait" loading="eager">
-            </div>
-            <div class="hero-text-wrapper" data-scroll="clip">
-                <span class="hero-kicker">MSc CS (DATA ANALYTICS) · FULL-STACK &amp; UI/UX</span>
-                <h1 class="hero-name">JEFIN<span class="red-period" aria-hidden="true"></span></h1>
-                <p class="hero-sub" data-scroll="clip">
-                    <span class="sub-item"><span class="sub-bullet">•</span> FRONTEND</span>
-                    <span class="sub-item"><span class="sub-bullet">•</span> DESIGNER</span>
-                    <span class="sub-item"><span class="sub-bullet">•</span> WEB CRAFTSMAN</span>
-                    <span class="sub-item"><span class="sub-bullet">•</span> PHOTOGRAPHER</span>
-                </p>
+    <!-- Hero Section -->
+    <section class="hero-section" id="about">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+            <div class="shape shape-5"></div>
+            <div class="shape shape-6"></div>
+        </div>
+        <div class="hero-image-wrapper" id="hero-parallax">
+            <img src="assets/avatar2.webp" alt="Jefin Moody Portrait" class="moody-portrait" loading="lazy">
+        </div>
+        <div class="hero-text-wrapper" data-scroll="clip">
+            <h1 class="hero-name">JEFIN<span class="red-period"></span></h1>
+            <p class="hero-sub" data-scroll="clip">
+                <span class="sub-item"><span class="sub-bullet">•</span> FULL-STACK</span>
+                <span class="sub-item"><span class="sub-bullet">•</span> FRONTEND</span>
+                <span class="sub-item"><span class="sub-bullet">•</span> DESIGNER</span>
+                <span class="sub-item"><span class="sub-bullet">•</span> PHOTOGRAPHER</span>
+            </p>
 
-                <div class="hero-socials">
-                    <a href="https://www.linkedin.com/in/jefin08" target="_blank" rel="noopener noreferrer"
-                        class="social-circle" aria-label="LinkedIn Profile" title="LinkedIn">
-                        <i class="devicon-linkedin-plain" aria-hidden="true"></i>
-                    </a>
-                    <a href="https://github.com/jefin08" target="_blank" rel="noopener noreferrer"
-                        class="social-circle" aria-label="GitHub Profile" title="GitHub">
-                        <i class="devicon-github-original" aria-hidden="true"></i>
-                    </a>
-                    <a href="mailto:jefinjobi11@gmail.com" class="social-circle email-icon"
-                        aria-label="Send Email" title="Email Me">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
-                            </path>
-                            <polyline points="22,6 12,13 2,6"></polyline>
-                        </svg>
-                    </a>
-                    <a href="assets/Jefin Jobi Resume 2v.pdf" target="_blank" rel="noopener noreferrer"
-                        class="social-circle cv-icon" aria-label="Download Resume PDF" title="Download CV">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                            <polyline points="7 10 12 15 17 10"></polyline>
-                            <line x1="12" y1="15" x2="12" y2="3"></line>
-                        </svg>
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Tech Stack Bar -->
-        <div class="tech-stack-bar" aria-label="Technical Skills">
-            <div class="marquee-content">
-                <div class="tech-item"><i class="devicon-html5-plain"></i> HTML5</div>
-                <div class="tech-item"><i class="devicon-css3-plain"></i> CSS3</div>
-                <div class="tech-item"><i class="devicon-javascript-plain"></i> JS</div>
-                <div class="tech-item"><i class="devicon-react-original"></i> REACT</div>
-                <div class="tech-item"><i class="devicon-tailwindcss-plain"></i> TAILWIND</div>
-                <div class="tech-item"><i class="devicon-bootstrap-plain"></i> BOOTSTRAP</div>
-                <div class="tech-item"><i class="devicon-python-plain"></i> PYTHON</div>
-                <div class="tech-item"><i class="devicon-django-plain"></i> DJANGO</div>
-                <div class="tech-item"><i class="devicon-nodejs-plain"></i> NODE.JS</div>
-                <div class="tech-item"><i class="devicon-java-plain"></i> JAVA</div>
-                <div class="tech-item"><i class="devicon-mysql-plain"></i> MYSQL</div>
-                <div class="tech-item"><i class="devicon-postgresql-plain"></i> POSTGRESQL</div>
-                <div class="tech-item"><i class="devicon-oracle-original"></i> ORACLE</div>
-                <div class="tech-item"><i class="devicon-firebase-plain"></i> FIREBASE</div>
-                <div class="tech-item"><i class="devicon-figma-plain"></i> FIGMA</div>
-                <div class="tech-item"><i class="devicon-git-plain"></i> GIT</div>
-                <!-- Continuous scrolling duplicate -->
-                <div class="tech-item" aria-hidden="true"><i class="devicon-html5-plain"></i> HTML5</div>
-                <div class="tech-item" aria-hidden="true"><i class="devicon-css3-plain"></i> CSS3</div>
-                <div class="tech-item" aria-hidden="true"><i class="devicon-javascript-plain"></i> JS</div>
-                <div class="tech-item" aria-hidden="true"><i class="devicon-react-original"></i> REACT</div>
-                <div class="tech-item" aria-hidden="true"><i class="devicon-tailwindcss-plain"></i> TAILWIND</div>
-                <div class="tech-item" aria-hidden="true"><i class="devicon-bootstrap-plain"></i> BOOTSTRAP</div>
-                <div class="tech-item" aria-hidden="true"><i class="devicon-python-plain"></i> PYTHON</div>
-                <div class="tech-item" aria-hidden="true"><i class="devicon-django-plain"></i> DJANGO</div>
-                <div class="tech-item" aria-hidden="true"><i class="devicon-nodejs-plain"></i> NODE.JS</div>
-                <div class="tech-item" aria-hidden="true"><i class="devicon-java-plain"></i> JAVA</div>
-                <div class="tech-item" aria-hidden="true"><i class="devicon-mysql-plain"></i> MYSQL</div>
-                <div class="tech-item" aria-hidden="true"><i class="devicon-postgresql-plain"></i> POSTGRESQL</div>
-                <div class="tech-item" aria-hidden="true"><i class="devicon-oracle-original"></i> ORACLE</div>
-                <div class="tech-item" aria-hidden="true"><i class="devicon-firebase-plain"></i> FIREBASE</div>
-                <div class="tech-item" aria-hidden="true"><i class="devicon-figma-plain"></i> FIGMA</div>
-                <div class="tech-item" aria-hidden="true"><i class="devicon-git-plain"></i> GIT</div>
+            <div class="hero-socials">
+                <a href="https://www.linkedin.com/in/jefinjobi" target="_blank" class="social-circle">
+                    <i class="devicon-linkedin-plain"></i>
+                </a>
+                <a href="https://github.com/jefin08" target="_blank" class="social-circle">
+                    <i class="devicon-github-original"></i>
+                </a>
+                <a href="mailto:jefinjobi11@gmail.com" class="social-circle email-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                        <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                </a>
+                <a href="assets/Jefin Jobi Resume.pdf" target="_blank" class="social-circle cv-icon"
+                    title="Download CV">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="7 10 12 15 17 10"></polyline>
+                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                    </svg>
+                </a>
             </div>
         </div>
+    </section>
 
-        <!-- Expertise Section -->
-        <section class="expertise-section" id="expertise">
-            <h2 class="section-title" data-scroll="right"><span class="line-under-text">EXPERTISE</span></h2>
-            <div class="expertise-list">
+    <!-- Tech Stack Bar -->
+    <div class="tech-stack-bar">
+        <div class="marquee-content">
+            <div class="tech-item"><i class="devicon-html5-plain"></i> HTML</div>
+            <div class="tech-item"><i class="devicon-css3-plain"></i> CSS</div>
+            <div class="tech-item"><i class="devicon-javascript-plain"></i> JS</div>
+            <div class="tech-item"><i class="devicon-react-original"></i> REACT</div>
+            <div class="tech-item"><i class="devicon-tailwindcss-plain"></i> TAILWIND</div>
+            <div class="tech-item"><i class="devicon-bootstrap-plain"></i> BOOTSTRAP</div>
+            <div class="tech-item"><i class="devicon-python-plain"></i> PYTHON</div>
+            <div class="tech-item"><i class="devicon-django-plain"></i> DJANGO</div>
+            <div class="tech-item"><i class="devicon-redis-plain"></i> REDIS</div>
+            <div class="tech-item"><i class="devicon-java-plain"></i> JAVA</div>
+            <div class="tech-item"><i class="devicon-mysql-plain"></i> MYSQL</div>
+            <div class="tech-item"><i class="devicon-oracle-original"></i> ORACLE</div>
+            <div class="tech-item"><i class="devicon-postgresql-plain"></i> POSTGRESQL</div>
+            <div class="tech-item"><i class="devicon-git-plain"></i> GIT</div>
+            <!-- Continuous scrolling and smooth moving -->
+            <div class="tech-item"><i class="devicon-html5-plain"></i> HTML</div>
+            <div class="tech-item"><i class="devicon-css3-plain"></i> CSS</div>
+            <div class="tech-item"><i class="devicon-javascript-plain"></i> JS</div>
+            <div class="tech-item"><i class="devicon-react-original"></i> REACT</div>
+            <div class="tech-item"><i class="devicon-tailwindcss-plain"></i> TAILWIND</div>
+            <div class="tech-item"><i class="devicon-bootstrap-plain"></i> BOOTSTRAP</div>
+            <div class="tech-item"><i class="devicon-python-plain"></i> PYTHON</div>
+            <div class="tech-item"><i class="devicon-django-plain"></i> DJANGO</div>
+            <div class="tech-item"><i class="devicon-redis-plain"></i> REDIS</div>
+            <div class="tech-item"><i class="devicon-java-plain"></i> JAVA</div>
+            <div class="tech-item"><i class="devicon-mysql-plain"></i> MYSQL</div>
+            <div class="tech-item"><i class="devicon-oracle-original"></i> ORACLE</div>
+            <div class="tech-item"><i class="devicon-postgresql-plain"></i> POSTGRESQL</div>
+            <div class="tech-item"><i class="devicon-git-plain"></i> GIT</div>
+        </div>
+    </div>
 
-                <div class="exp-row" data-scroll="tilt" style="--stagger: 0">
-                    <div class="exp-left">
-                        <span class="exp-index">01</span>
-                        <h3 class="exp-title">FRONTEND DEVELOPMENT</h3>
-                    </div>
-                    <div class="exp-right">
-                        <p class="exp-desc">Creating responsive, interactive, and beautifully crafted user interfaces
-                            with React.js, JavaScript (ES6+), Tailwind CSS, and modern web aesthetics.</p>
-                        <div class="exp-tags">
-                            <span>REACT.JS</span>
-                            <span>ES6+</span>
-                            <span>TAILWIND</span>
-                            <span>QA TESTING</span>
+    <!-- Experience Section -->
+    <section class="experience-section" id="experience">
+        <h2 class="section-title" data-scroll="left"><span class="line-under-text">EXPERIENCE</span></h2>
+        <div class="experience-list">
+            <article class="experience-card" data-scroll="tilt" style="--stagger: 0">
+                <div class="experience-header">
+                    <div class="experience-role-wrap">
+                        <span class="experience-index">01</span>
+                        <div>
+                            <h3 class="experience-role">AI/QC TOOL DEVELOPMENT INTERN</h3>
+                            <p class="experience-company">GP3 Cloud Innovations (OPC) Private Limited &middot; Edappally, Ernakulam</p>
                         </div>
                     </div>
+                    <span class="experience-period">22 SEP 2026 – 27 SEP 2026</span>
                 </div>
+                <ul class="experience-points">
+                    <li>Annotated components in coaxial network maps using CVAT for an AI/QC tool.</li>
+                    <li>Reviewed labeled data against quality guidelines; recognized by the Managing Director for accurate, timely work.</li>
+                </ul>
+            </article>
+        </div>
+    </section>
 
-                <div class="exp-row" data-scroll="tilt" style="--stagger: 1">
-                    <div class="exp-left">
-                        <span class="exp-index">02</span>
-                        <h3 class="exp-title">BACKEND DEVELOPMENT</h3>
-                    </div>
-                    <div class="exp-right">
-                        <p class="exp-desc">Building scalable REST APIs, robust logic architectures, and efficient data
-                            pipelines using Python, Django, Node.js, and Java.</p>
-                        <div class="exp-tags">
-                            <span>PYTHON</span>
-                            <span>DJANGO</span>
-                            <span>NODE.JS</span>
-                            <span>REST API</span>
-                        </div>
-                    </div>
+    <!-- Expertise Section -->
+    <section class="expertise-section" id="expertise">
+        <h2 class="section-title" data-scroll="right"><span class="line-under-text">EXPERTISE</span></h2>
+        <div class="expertise-list">
+
+            <div class="exp-row" data-scroll="tilt" style="--stagger: 0">
+                <div class="exp-left">
+                    <span class="exp-index">01</span>
+                    <h3 class="exp-title">FRONTEND DEVELOPMENT</h3>
                 </div>
-
-                <div class="exp-row" data-scroll="tilt" style="--stagger: 2">
-                    <div class="exp-left">
-                        <span class="exp-index">03</span>
-                        <h3 class="exp-title">DESIGNING (CANVA, FIGMA)</h3>
-                    </div>
-                    <div class="exp-right">
-                        <p class="exp-desc">Crafting elegant UI/UX systems, interactive wireframes, and cohesive
-                            visual, brand-aligned assets backed by sharp photographic composition.</p>
-                        <div class="exp-tags">
-                            <span>FIGMA</span>
-                            <span>CANVA</span>
-                            <span>UI/UX</span>
-                            <span>PHOTOGRAPHY</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="exp-row" data-scroll="tilt" style="--stagger: 3">
-                    <div class="exp-left">
-                        <span class="exp-index">04</span>
-                        <h3 class="exp-title">DATABASE &amp; DATA ANALYTICS</h3>
-                    </div>
-                    <div class="exp-right">
-                        <p class="exp-desc">Architecting optimized relational schemas and analytical workflows across
-                            PostgreSQL, MySQL, Oracle, Firebase, Pandas, and NumPy.</p>
-                        <div class="exp-tags">
-                            <span>POSTGRESQL</span>
-                            <span>MYSQL</span>
-                            <span>PANDAS</span>
-                            <span>NUMPY</span>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- Projects Section -->
-        <section class="projects-section" id="works">
-            <div class="section-header-bar">
-                <h2 class="section-title" data-scroll="left">THE FORGE</h2>
-                <span class="section-hint" data-scroll="fade">SELECT A BUILD TO INSPECT GALLERY</span>
-            </div>
-            <div class="forge-grid">
-                <!-- Constructo Project -->
-                <article class="forge-item img-card" data-scroll="flip" style="--stagger: 0" data-project="constructo"
-                    tabindex="0" role="button" aria-label="Inspect Constructo project details"
-                    data-scatter="assets/Project 1/Screenshot 2026-02-13 142601.png,assets/Project 1/Screenshot 2026-02-13 142728.png,assets/Project 1/Screenshot 2026-02-13 142548.png">
-                    <div class="forge-img-wrap">
-                        <img src="assets/Project 1/Screenshot 2026-02-13 142548.png" alt="Constructo Preview"
-                            class="clean-img" loading="lazy">
-                        <span class="forge-inspect-pill">INSPECT BUILD ↗</span>
-                    </div>
-                    <div class="forge-caption">
-                        <div class="forge-title-row">
-                            <h4 class="forge-name">CONSTRUCTO</h4>
-                            <span class="forge-meta-year">2024</span>
-                        </div>
-                        <span class="forge-cat">E-COMMERCE BUILD · PHP &amp; MYSQL</span>
-                    </div>
-                </article>
-
-                <!-- Beta Care HMS Project -->
-                <article class="forge-item img-card" data-scroll="flip" style="--stagger: 1" data-project="betacare"
-                    tabindex="0" role="button" aria-label="Inspect Beta Care HMS project details"
-                    data-scatter="assets/Project 2/Screenshot 2026-03-12 141215.png,assets/Project 2/Screenshot 2026-03-12 141233.png,assets/Project 2/Screenshot 2026-03-12 141403.png">
-                    <div class="forge-img-wrap">
-                        <img src="assets/Project 2/Screenshot 2026-03-12 141215.png" alt="Beta Care HMS Preview"
-                            class="clean-img" loading="lazy">
-                        <span class="forge-inspect-pill">INSPECT BUILD ↗</span>
-                    </div>
-                    <div class="forge-caption">
-                        <div class="forge-title-row">
-                            <h4 class="forge-name">BETA CARE HMS</h4>
-                            <span class="forge-meta-year">2026</span>
-                        </div>
-                        <span class="forge-cat">HOSPITAL SYSTEM · DJANGO &amp; MYSQL</span>
-                    </div>
-                </article>
-
-                <!-- EMS Project -->
-                <article class="forge-item img-card" data-scroll="flip" style="--stagger: 2" data-project="ems"
-                    tabindex="0" role="button" aria-label="Inspect EMS project details"
-                    data-scatter="assets/Project 3/Screenshot 2026-03-06 113413.png,assets/Project 3/Screenshot 2026-03-06 113621.png,assets/Project 3/Screenshot 2026-03-03 125630.png">
-                    <div class="forge-img-wrap">
-                        <img src="assets/Project 3/Screenshot 2026-03-06 113123.png" alt="EMS Preview" class="clean-img"
-                            loading="lazy">
-                        <span class="forge-inspect-pill">INSPECT BUILD ↗</span>
-                    </div>
-                    <div class="forge-caption">
-                        <div class="forge-title-row">
-                            <h4 class="forge-name">EMS</h4>
-                            <span class="forge-meta-year">2026</span>
-                        </div>
-                        <span class="forge-cat">MANAGEMENT SUITE · JAVA &amp; MYSQL</span>
-                    </div>
-                </article>
-
-                <!-- HAR Lab Project -->
-                <article class="forge-item img-card" data-scroll="flip" style="--stagger: 3" data-project="harlab"
-                    tabindex="0" role="button" aria-label="Inspect HAR Lab project details"
-                    data-scatter="assets/Project 4/Screenshot 2026-03-06 174501.png,assets/Project 4/Screenshot 2026-03-06 174518.png,assets/Project 4/Screenshot 2026-03-06 174531.png">
-                    <div class="forge-img-wrap">
-                        <img src="assets/Project 4/Screenshot 2026-03-06 174314.png" alt="HAR Lab Preview"
-                            class="clean-img" loading="lazy">
-                        <span class="forge-inspect-pill">INSPECT BUILD ↗</span>
-                    </div>
-                    <div class="forge-caption">
-                        <div class="forge-title-row">
-                            <h4 class="forge-name">HAR LAB</h4>
-                            <span class="forge-meta-year">2026</span>
-                        </div>
-                        <span class="forge-cat">AI &amp; DEEP LEARNING · PYTHON</span>
-                    </div>
-                </article>
-
-            </div>
-        </section>
-
-        <!-- Achievements Section -->
-        <section class="achievements-section" id="achievements">
-            <h2 class="section-title" data-scroll="right">ACHIEVEMENTS</h2>
-            <div class="achievements-list">
-
-                <div class="achv-row" data-scroll="blinds" style="--stagger: 0">
-                    <div class="achv-left">
-                        <span class="achv-index">01</span>
-                        <h3 class="achv-title">MSc CS DA</h3>
-                    </div>
-                    <div class="achv-right">
-                        <span class="achv-award">Master's in Computer Science (Data Analytics) · Rajagiri College</span>
-                        <span class="achv-year">2025 – ongoing</span>
-                    </div>
-                </div>
-
-                <div class="achv-row" data-scroll="blinds" style="--stagger: 1">
-                    <div class="achv-left">
-                        <span class="achv-index">02</span>
-                        <h3 class="achv-title">CSTAR COORDINATOR</h3>
-                    </div>
-                    <div class="achv-right">
-                        <span class="achv-award">Technical Lead · Rajagiri College of Social Sciences</span>
-                        <span class="achv-year">2025 – ongoing</span>
-                    </div>
-                </div>
-
-                <div class="achv-row" data-scroll="blinds" style="--stagger: 2">
-                    <div class="achv-left">
-                        <span class="achv-index">03</span>
-                        <h3 class="achv-title">IBM CERTIFIED</h3>
-                    </div>
-                    <div class="achv-right">
-                        <span class="achv-award">Applied Data Science with Python (Level 2) · IBM</span>
-                        <span class="achv-year">2025</span>
-                    </div>
-                </div>
-
-                <div class="achv-row" data-scroll="blinds" style="--stagger: 3">
-                    <div class="achv-left">
-                        <span class="achv-index">04</span>
-                        <h3 class="achv-title">BACHELOR'S DEGREE</h3>
-                    </div>
-                    <div class="achv-right">
-                        <span class="achv-award">Bachelor of Computer Applications · Kristu Jyoti College</span>
-                        <span class="achv-year">2022 – 2025</span>
-                    </div>
-                </div>
-
-                <div class="achv-row" data-scroll="blinds" style="--stagger: 4">
-                    <div class="achv-left">
-                        <span class="achv-index">05</span>
-                        <h3 class="achv-title">TEAM HEAD</h3>
-                    </div>
-                    <div class="achv-right">
-                        <span class="achv-award">Constructo · Construction Material E-Commerce Platform</span>
-                        <span class="achv-year">2024</span>
-                    </div>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- Publications Section -->
-        <section class="publications-section" id="publications">
-            <h2 class="section-title" data-scroll="left"><span class="line-under-text">PUBLICATIONS</span></h2>
-
-            <div class="editorial-pub-block" data-scroll="tilt" id="pub-record-card" role="button" tabindex="0"
-                aria-label="View publication details for Innovations in Green Technology">
-                <div class="pub-meta">
-                    <span class="pub-year">2024</span>
-                    <span class="pub-category">// PAPER PRESENTATION</span>
-                </div>
-
-                <h3 class="pub-headline">Innovations in Green Technology:<br><span class="pub-subheadline">Paving the
-                        Way for a Sustainable Future</span></h3>
-
-                <div class="pub-footer-bar">
-                    <div class="pub-conference">
-                        <span class="dot" aria-hidden="true"></span> FOURTH INTERNATIONAL CONFERENCE ON MODERN COMPUTING
-                        TRENDS AND TECHNOLOGY (ICMCTT-IV)
-                    </div>
-                    <button type="button" class="pub-action" id="pub-verify-btn">
-                        <span class="pulse-ring" aria-hidden="true"></span>
-                        VERIFY RECORD
-                    </button>
+                <div class="exp-right">
+                    <p class="exp-desc">Creating responsive, interactive, and beautifully crafted user interfaces with
+                        precise focus on modern web aesthetics and performance.</p>
                 </div>
             </div>
-        </section>
 
-        <!-- Certifications Section -->
-        <section class="certifications-section" id="certifications">
-            <h2 class="section-title" data-scroll="right"><span class="line-under-text">CERTIFICATIONS</span></h2>
-            <div class="cert-instructions" data-scroll="fade">
-                <span>TAP TO PREVIEW · EXPAND FOR FULL VIEW</span>
+            <div class="exp-row" data-scroll="tilt" style="--stagger: 1">
+                <div class="exp-left">
+                    <span class="exp-index">02</span>
+                    <h3 class="exp-title">FULL-STACK DEVELOPER</h3>
+                </div>
+                <div class="exp-right">
+                    <p class="exp-desc">Building end-to-end web applications with React.js, Python, Django, REST APIs,
+                        real-time WebSockets, Celery, and Redis.</p>
+                </div>
             </div>
 
-            <div class="cert-grid" data-scroll="scale">
-                <!-- Cert 1 -->
-                <div class="cert-card" tabindex="0" role="button"
-                    aria-label="Preview Applied Data Science with Python - Level 2 certificate">
-                    <div class="cert-top">
-                        <span class="cert-year">2025</span>
-                        <span class="cert-provider">IBM</span>
-                    </div>
-                    <h3 class="cert-title">Applied Data Science with Python - Level 2</h3>
-                    <div class="cert-hover-layer">
-                        <span class="cert-verify">VERIFIED CREDENTIAL</span>
-                        <div class="view-circle">VIEW</div>
-                    </div>
+            <div class="exp-row" data-scroll="tilt" style="--stagger: 2">
+                <div class="exp-left">
+                    <span class="exp-index">03</span>
+                    <h3 class="exp-title">DESIGNING (CANVA, FIGMA)</h3>
+                </div>
+                <div class="exp-right">
+                    <p class="exp-desc">Crafting elegant UI/UX designs, comprehensive wireframes, and engaging visual,
+                        brand-aligned assets.</p>
+                </div>
+            </div>
 
-                    <div class="cert-preview">
+            <div class="exp-row" data-scroll="tilt" style="--stagger: 3">
+                <div class="exp-left">
+                    <span class="exp-index">04</span>
+                    <h3 class="exp-title">DATABASE DESIGNING</h3>
+                </div>
+                <div class="exp-right">
+                    <p class="exp-desc">Architecting highly optimized, logical schemas and scalable data structures
+                        across relational databases like PostgreSQL and MySQL.</p>
+                </div>
+            </div>
+
+            <div class="exp-row" data-scroll="tilt" style="--stagger: 4">
+                <div class="exp-left">
+                    <span class="exp-index">05</span>
+                    <h3 class="exp-title">DATA ANNOTATION (CVAT)</h3>
+                </div>
+                <div class="exp-right">
+                    <p class="exp-desc">Annotating components in coaxial network maps using CVAT and reviewing labeled
+                        datasets against strict AI/QC quality guidelines.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="projects-section" id="works">
+        <h2 class="section-title" data-scroll="left">THE FORGE</h2>
+        <div class="forge-grid">
+            <!-- Constructo Project -->
+            <article class="forge-item img-card" data-scroll="flip" style="--stagger: 0"
+                data-scatter="assets/Project 1/Screenshot 2026-02-13 142601.png,assets/Project 1/Screenshot 2026-02-13 142728.png,assets/Project 1/Screenshot 2026-02-13 142548.png">
+                <div class="forge-img-wrap">
+                    <img src="assets/Project 1/Screenshot 2026-02-13 142548.png" alt="Constructo Preview"
+                        class="clean-img">
+                </div>
+                <div class="forge-caption">
+                    <div class="forge-title-row">
+                        <h4 class="forge-name">CONSTRUCTO</h4>
+                        <span class="forge-meta-year">2024</span>
+                    </div>
+                    <span class="forge-cat">E-COMMERCE BUILD</span>
+                </div>
+            </article>
+
+            <!-- Beta Care HMS Project -->
+            <article class="forge-item img-card" data-scroll="flip" style="--stagger: 1"
+                data-scatter="assets/Project 2/Screenshot 2026-03-12 141215.png,assets/Project 2/Screenshot 2026-03-12 141233.png,assets/Project 2/Screenshot 2026-03-12 141403.png">
+                <div class="forge-img-wrap">
+                    <img src="assets/Project 2/Screenshot 2026-03-12 141215.png" alt="Beta Care HMS Preview"
+                        class="clean-img">
+                </div>
+                <div class="forge-caption">
+                    <div class="forge-title-row">
+                        <h4 class="forge-name">BETA CARE HMS</h4>
+                        <span class="forge-meta-year">2026</span>
+                    </div>
+                    <span class="forge-cat">DJANGO & MYSQL</span>
+                </div>
+            </article>
+
+            <!-- EMS Project -->
+            <article class="forge-item img-card" data-scroll="flip" style="--stagger: 2"
+                data-scatter="assets/Project 3/Screenshot 2026-03-06 113413.png,assets/Project 3/Screenshot 2026-03-06 113621.png,assets/Project 3/Screenshot 2026-03-03 125630.png">
+                <div class="forge-img-wrap">
+                    <img src="assets/Project 3/Screenshot 2026-03-06 113123.png" alt="EMS Preview" class="clean-img">
+                </div>
+                <div class="forge-caption">
+                    <div class="forge-title-row">
+                        <h4 class="forge-name">EMS</h4>
+                        <span class="forge-meta-year">2026</span>
+                    </div>
+                    <span class="forge-cat">JAVA & MYSQL</span>
+                </div>
+            </article>
+
+            <!-- HAR Lab Project -->
+            <article class="forge-item img-card" data-scroll="flip" style="--stagger: 3"
+                data-scatter="assets/Project 4/Screenshot 2026-03-06 174501.png,assets/Project 4/Screenshot 2026-03-06 174518.png,assets/Project 4/Screenshot 2026-03-06 174531.png">
+                <div class="forge-img-wrap">
+                    <img src="assets/Project 4/Screenshot 2026-03-06 174314.png" alt="HAR Lab Preview"
+                        class="clean-img">
+                </div>
+                <div class="forge-caption">
+                    <div class="forge-title-row">
+                        <h4 class="forge-name">HAR LAB</h4>
+                        <span class="forge-meta-year">2026</span>
+                    </div>
+                    <span class="forge-cat">AI & DEEP LEARNING</span>
+                </div>
+            </article>
+
+            <!-- CollabSphere Project -->
+            <article class="forge-item img-card feature-card" data-scroll="flip" style="--stagger: 4">
+                <div class="forge-img-wrap forge-feature-box">
+                    <div class="forge-feature-inner">
+                        <span class="forge-feature-tag">FULL-STACK &middot; AI MATCHMAKING</span>
+                        <h5 class="forge-feature-subtitle">Conference Networking &amp; Collaboration Platform</h5>
+                        <ul class="forge-feature-list">
+                            <li>Groq LLM APIs for AI-based attendee matchmaking</li>
+                            <li>Real-time notifications via Django Channels &amp; WebSockets</li>
+                            <li>Role-based access for Student, Faculty, Researcher &amp; Admin</li>
+                        </ul>
+                        <div class="forge-feature-stack">
+                            <span>Python</span><span>Django</span><span>MySQL</span><span>Channels</span><span>Groq AI</span><span>Bootstrap 5</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="forge-caption">
+                    <div class="forge-title-row">
+                        <h4 class="forge-name">COLLABSPHERE</h4>
+                        <span class="forge-meta-year">2026</span>
+                    </div>
+                    <span class="forge-cat">DJANGO, WEBSOCKETS &amp; GROQ AI</span>
+                </div>
+            </article>
+
+            <!-- EduExam Pro Project -->
+            <article class="forge-item img-card feature-card" data-scroll="flip" style="--stagger: 5">
+                <div class="forge-img-wrap forge-feature-box">
+                    <div class="forge-feature-inner">
+                        <span class="forge-feature-tag">FULL-STACK &middot; ASSESSMENT ENGINE</span>
+                        <h5 class="forge-feature-subtitle">Examination &amp; Coding Assessment Platform</h5>
+                        <ul class="forge-feature-list">
+                            <li>Role-based MCQ exams, coding tests &amp; self-paced practice</li>
+                            <li>REST APIs with DRF and async tasks via Celery &amp; Redis</li>
+                            <li>In-browser code evaluation (Python, C++, Java) with anti-cheating</li>
+                        </ul>
+                        <div class="forge-feature-stack">
+                            <span>Python</span><span>Django</span><span>DRF</span><span>Celery</span><span>Redis</span><span>MySQL</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="forge-caption">
+                    <div class="forge-title-row">
+                        <h4 class="forge-name">EDUEXAM PRO</h4>
+                        <span class="forge-meta-year">2026</span>
+                    </div>
+                    <span class="forge-cat">DRF, CELERY &amp; REDIS</span>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section class="achievements-section" id="achievements">
+        <h2 class="section-title" data-scroll="right">ACHIEVEMENTS</h2>
+        <div class="achievements-list">
+
+            <div class="achv-row" data-scroll="blinds" style="--stagger: 0">
+                <div class="achv-left">
+                    <span class="achv-index">01</span>
+                    <h3 class="achv-title">MSc CS DA</h3>
+                </div>
+                <div class="achv-right">
+                    <span class="achv-award">Master's in Computer Science with Data Analytics</span>
+                    <span class="achv-year">2025 – ongoing</span>
+                </div>
+            </div>
+
+            <div class="achv-row" data-scroll="blinds" style="--stagger: 1">
+                <div class="achv-left">
+                    <span class="achv-index">02</span>
+                    <h3 class="achv-title">CSTAR COORDINATOR</h3>
+                </div>
+                <div class="achv-right">
+                    <span class="achv-award">Rajagiri College</span>
+                    <span class="achv-year">2025 – 2026</span>
+                </div>
+            </div>
+
+            <div class="achv-row" data-scroll="blinds" style="--stagger: 2">
+                <div class="achv-left">
+                    <span class="achv-index">03</span>
+                    <h3 class="achv-title">IBM CERTIFIED</h3>
+                </div>
+                <div class="achv-right">
+                    <span class="achv-award">Python for Data Analytics · IBM</span>
+                    <span class="achv-year">2025</span>
+                </div>
+            </div>
+
+            <div class="achv-row" data-scroll="blinds" style="--stagger: 3">
+                <div class="achv-left">
+                    <span class="achv-index">04</span>
+                    <h3 class="achv-title">BACHELOR'S DEGREE</h3>
+                </div>
+                <div class="achv-right">
+                    <span class="achv-award">Bachelor of Computer Application</span>
+                    <span class="achv-year">2022 – 2025</span>
+                </div>
+            </div>
+
+            <div class="achv-row" data-scroll="blinds" style="--stagger: 4">
+                <div class="achv-left">
+                    <span class="achv-index">05</span>
+                    <h3 class="achv-title">TEAM HEAD</h3>
+                </div>
+                <div class="achv-right">
+                    <span class="achv-award">Constructo · Construction Material Web App</span>
+                    <span class="achv-year">2024</span>
+                </div>
+            </div>
+
+            <div class="achv-row" data-scroll="blinds" style="--stagger: 5">
+                <div class="achv-left">
+                    <span class="achv-index">06</span>
+                    <h3 class="achv-title">OPEN SOURCE</h3>
+                </div>
+                <div class="achv-right">
+                    <span class="achv-award">10+ Public GitHub Repositories · Active Contributor</span>
+                    <span class="achv-year">ONGOING</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Publications Section -->
+    <section class="publications-section" id="publications">
+        <h2 class="section-title" data-scroll="left"><span class="line-under-text">PUBLICATIONS</span></h2>
+
+        <div class="editorial-pub-block" data-scroll="tilt">
+            <div class="pub-meta">
+                <span class="pub-year">2024</span>
+                <span class="pub-category">// PAPER PRESENTATION</span>
+            </div>
+
+            <h3 class="pub-headline">Innovations in Green Technology:<br><span class="pub-subheadline">Paving the Way
+                    for a Sustainable Future</span></h3>
+
+            <div class="pub-footer-bar">
+                <div class="pub-conference">
+                    <span class="dot"></span> FOURTH INTERNATIONAL CONFERENCE ON MODERN COMPUTING TRENDS AND TECHNOLOGY
+                    (ICMCTT-IV)
+                </div>
+                <a href="Certificate/Mr . Jefin Jobi_certificate.pdf" target="_blank" rel="noopener noreferrer"
+                    class="pub-action pub-cert-link" aria-label="View conference certificate PDF">
+                    <div class="pulse-ring"></div>
+                    <span class="pub-action-default">VERIFY RECORD</span>
+                    <span class="pub-action-hover">VIEW CERTIFICATE</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="certifications-section" id="certifications">
+        <h2 class="section-title" data-scroll="right"><span class="line-under-text">CERTIFICATIONS</span></h2>
+        <div class="cert-instructions" data-scroll="fade">
+            <span>HOVER TO PREVIEW</span>
+            <span class="dot-separator">&bull;</span>
+            <span>CLICK VIEW PDF FOR FULL DOCUMENT</span>
+        </div>
+
+        <!-- To add a new certification, copy a card below, set data-pdf="Certificate/your-file.pdf" and data-date="YYYY-MM-DD" -->
+        <div class="cert-grid" data-scroll="scale">
+            <!-- Cert 1 (Mar 03, 2026) -->
+            <div class="cert-card" data-date="2026-03-03">
+                <div class="cert-top">
+                    <span class="cert-year">MAR 2026</span>
+                    <span class="cert-provider">IBM</span>
+                </div>
+                <h3 class="cert-title">Applied Data Science with Python - Level 2</h3>
+                <div class="cert-hover-layer">
+                    <span class="cert-verify">VERIFIED CREDENTIAL</span>
+                </div>
+
+                <div class="cert-preview">
+                    <div class="cert-line"></div>
+                    <div class="cert-preview-media">
                         <img src="Certificate/Screenshot 2026-04-02 145615.png"
-                            alt="Applied Data Science with Python - Level 2" class="cert-image" loading="lazy">
-                        <button type="button" class="cert-expand-btn" aria-label="Expand certificate">EXPAND ↗</button>
-                    </div>
-                </div>
-
-                <!-- Cert 2 -->
-                <div class="cert-card" tabindex="0" role="button"
-                    aria-label="Preview NoCode / Low Code Hackathon certificate">
-                    <div class="cert-top">
-                        <span class="cert-year">2024</span>
-                        <span class="cert-provider">Hackathon</span>
-                    </div>
-                    <h3 class="cert-title">NoCode / Low Code Hackathon</h3>
-                    <div class="cert-hover-layer">
-                        <span class="cert-verify">VERIFIED CREDENTIAL</span>
-                        <div class="view-circle">VIEW</div>
-                    </div>
-
-                    <div class="cert-preview">
-                        <img src="Certificate/WhatsApp Image 2026-04-05 at 2.01.38 PM.jpeg"
-                            alt="NoCode / Low Code Hackathon" class="cert-image" loading="lazy">
-                        <button type="button" class="cert-expand-btn" aria-label="Expand certificate">EXPAND ↗</button>
-                    </div>
-                </div>
-
-                <!-- Cert 3 -->
-                <div class="cert-card" tabindex="0" role="button"
-                    aria-label="Preview Front End Development - HTML certificate">
-                    <div class="cert-top">
-                        <span class="cert-year">2024</span>
-                        <span class="cert-provider">Great Learning</span>
-                    </div>
-                    <h3 class="cert-title">Front End Development - HTML</h3>
-                    <div class="cert-hover-layer">
-                        <span class="cert-verify">VERIFIED CREDENTIAL</span>
-                        <div class="view-circle">VIEW</div>
-                    </div>
-
-                    <div class="cert-preview">
-                        <img src="Certificate/Screenshot 2026-04-05 140820.png" alt="Front End Development - HTML"
-                            class="cert-image" loading="lazy">
-                        <button type="button" class="cert-expand-btn" aria-label="Expand certificate">EXPAND ↗</button>
-                    </div>
-                </div>
-
-                <!-- Cert 4 -->
-                <div class="cert-card" tabindex="0" role="button"
-                    aria-label="Preview React.js Advanced Patterns certificate">
-                    <div class="cert-top">
-                        <span class="cert-year">2024</span>
-                        <span class="cert-provider">Udemy</span>
-                    </div>
-                    <h3 class="cert-title">React.js Advanced Patterns</h3>
-                    <div class="cert-hover-layer">
-                        <span class="cert-verify">VERIFIED CREDENTIAL</span>
-                        <div class="view-circle">VIEW</div>
-                    </div>
-
-                    <div class="cert-preview">
-                        <div class="cert-preview-inner">
-                            <svg viewBox="0 0 24 24" fill="none" class="pdf-icon" stroke="currentColor"
-                                stroke-width="1.5" aria-hidden="true">
-                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                                <polyline points="14 2 14 8 20 8"></polyline>
-                                <line x1="16" y1="13" x2="8" y2="13"></line>
-                                <line x1="16" y1="17" x2="8" y2="17"></line>
-                                <polyline points="10 9 9 9 8 9"></polyline>
-                            </svg>
-                            <span>UDEMY · 2024 CREDENTIAL</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Cert 5 -->
-                <div class="cert-card" tabindex="0" role="button"
-                    aria-label="Preview Data Analytics and Visualization Job Simulation certificate">
-                    <div class="cert-top">
-                        <span class="cert-year">2024</span>
-                        <span class="cert-provider">Forge</span>
-                    </div>
-                    <h3 class="cert-title">Data Analytics and Visualization Job Simulation</h3>
-                    <div class="cert-hover-layer">
-                        <span class="cert-verify">VERIFIED CREDENTIAL</span>
-                        <div class="view-circle">VIEW</div>
-                    </div>
-
-                    <div class="cert-preview">
-                        <img src="Certificate/Screenshot 2026-04-05 141012.png"
-                            alt="Data Analytics and Visualization Job Simulation" class="cert-image" loading="lazy">
-                        <button type="button" class="cert-expand-btn" aria-label="Expand certificate">EXPAND ↗</button>
-                    </div>
-                </div>
-
-                <!-- Cert 6 -->
-                <div class="cert-card" tabindex="0" role="button"
-                    aria-label="Preview Student Training Programme on Python 3.4.3 certificate">
-                    <div class="cert-top">
-                        <span class="cert-year">2023</span>
-                        <span class="cert-provider">IIT Bombay</span>
-                    </div>
-                    <h3 class="cert-title">Student Training Programme on Python 3.4.3</h3>
-                    <div class="cert-hover-layer">
-                        <span class="cert-verify">VERIFIED CREDENTIAL</span>
-                        <div class="view-circle">VIEW</div>
-                    </div>
-
-                    <div class="cert-preview">
-                        <img src="Certificate/Screenshot 2026-04-05 141734.png"
-                            alt="Student Training Programme on Python 3.4.3" class="cert-image" loading="lazy">
-                        <button type="button" class="cert-expand-btn" aria-label="Expand certificate">EXPAND ↗</button>
+                            alt="Applied Data Science with Python - Level 2" class="cert-image">
                     </div>
                 </div>
             </div>
-        </section>
 
-        <!-- Workflow / How I Work Section -->
-        <section class="workflow-section" id="how-i-work">
-            <h2 class="section-title" data-scroll="left"><span class="line-under-text">HOW I OPERATE</span></h2>
-
-            <div class="logic-engine-container">
-                <div class="logic-track" aria-hidden="true">
-                    <div class="logic-progress"></div>
+            <!-- Cert 2 (Feb 23, 2026) -->
+            <div class="cert-card" data-pdf="Certificate/Python IBM 1.pdf" data-date="2026-02-23">
+                <div class="cert-top">
+                    <span class="cert-year">FEB 2026</span>
+                    <span class="cert-provider">IBM SkillsBuild</span>
+                </div>
+                <h3 class="cert-title">Data Visualization with Python</h3>
+                <div class="cert-hover-layer">
+                    <span class="cert-verify">VERIFIED CREDENTIAL</span>
                 </div>
 
-                <div class="workflow-grid">
-                    <!-- Phase 01 -->
-                    <div class="workflow-item" data-scroll="fade-up">
-                        <div class="workflow-info">
-                            <span class="workflow-num">01</span>
-                            <h3 class="workflow-title">DECONSTRUCTION</h3>
-                            <p class="workflow-desc">Every project begins with a deep dive into logic. I break down
-                                complex requirements into atomic components, mapping out the architecture before a
-                                single line of code is written.</p>
-                            <div class="workflow-tags">
-                                <span>ANALYSIS</span>
-                                <span>ARCHITECTING</span>
-                                <span>LOGIC FLOW</span>
-                            </div>
+                <div class="cert-preview">
+                    <div class="cert-line"></div>
+                    <div class="cert-preview-media">
+                        <canvas class="cert-canvas" aria-label="Data Visualization with Python certificate"></canvas>
+                    </div>
+                    <a href="Certificate/Python IBM 1.pdf" target="_blank" rel="noopener noreferrer"
+                        class="cert-pdf-btn" aria-label="View Data Visualization with Python PDF">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                            <line x1="16" y1="13" x2="8" y2="13"></line>
+                            <line x1="16" y1="17" x2="8" y2="17"></line>
+                        </svg>
+                        <span>VIEW PDF</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Cert 3 (Feb 21, 2026) -->
+            <div class="cert-card" data-pdf="Certificate/Python IBM 2.pdf" data-date="2026-02-21">
+                <div class="cert-top">
+                    <span class="cert-year">FEB 2026</span>
+                    <span class="cert-provider">IBM SkillsBuild</span>
+                </div>
+                <h3 class="cert-title">Data Analysis with Python</h3>
+                <div class="cert-hover-layer">
+                    <span class="cert-verify">VERIFIED CREDENTIAL</span>
+                </div>
+
+                <div class="cert-preview">
+                    <div class="cert-line"></div>
+                    <div class="cert-preview-media">
+                        <canvas class="cert-canvas" aria-label="Data Analysis with Python certificate"></canvas>
+                    </div>
+                    <a href="Certificate/Python IBM 2.pdf" target="_blank" rel="noopener noreferrer"
+                        class="cert-pdf-btn" aria-label="View Data Analysis with Python PDF">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                            <line x1="16" y1="13" x2="8" y2="13"></line>
+                            <line x1="16" y1="17" x2="8" y2="17"></line>
+                        </svg>
+                        <span>VIEW PDF</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Cert 4 (Dec 28, 2025) -->
+            <div class="cert-card" data-pdf="Certificate/Python IBM 3.pdf" data-date="2025-12-28">
+                <div class="cert-top">
+                    <span class="cert-year">DEC 2025</span>
+                    <span class="cert-provider">IBM SkillsBuild</span>
+                </div>
+                <h3 class="cert-title">Python 101 for Data Science</h3>
+                <div class="cert-hover-layer">
+                    <span class="cert-verify">VERIFIED CREDENTIAL</span>
+                </div>
+
+                <div class="cert-preview">
+                    <div class="cert-line"></div>
+                    <div class="cert-preview-media">
+                        <canvas class="cert-canvas" aria-label="Python 101 for Data Science certificate"></canvas>
+                    </div>
+                    <a href="Certificate/Python IBM 3.pdf" target="_blank" rel="noopener noreferrer"
+                        class="cert-pdf-btn" aria-label="View Python 101 for Data Science PDF">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                            <line x1="16" y1="13" x2="8" y2="13"></line>
+                            <line x1="16" y1="17" x2="8" y2="17"></line>
+                        </svg>
+                        <span>VIEW PDF</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workflow / How I Work Section (Commented Out)
+    <section class="workflow-section" id="how-i-work">
+        <h2 class="section-title" data-scroll="left"><span class="line-under-text">HOW I OPERATE</span></h2>
+
+        <div class="logic-engine-container">
+            <div class="workflow-grid">
+                [Phase 01]
+                <div class="workflow-item" data-scroll="fade-up">
+                    <div class="workflow-info">
+                        <span class="workflow-num">01</span>
+                        <h3 class="workflow-title">DECONSTRUCTION</h3>
+                        <p class="workflow-desc">Every project begins with a deep dive into logic. I break down complex
+                            requirements into atomic components, mapping out the architecture before a single line of
+                            code is written.</p>
+                        <div class="workflow-tags">
+                            <span>ANALYSIS</span>
+                            <span>ARCHITECTING</span>
+                            <span>LOGIC FLOW</span>
                         </div>
-                        <div class="workflow-visual" aria-hidden="true">
-                            <div class="blueprint-box">
-                                <div class="grid-lines"></div>
-                                <div class="circuit-path"></div>
-                                <div class="pulse-node"></div>
+                    </div>
+                    <div class="workflow-visual">
+                        <div class="blueprint-box">
+                            <div class="grid-lines"></div>
+                            <div class="circuit-path"></div>
+                            <div class="pulse-node"></div>
+                        </div>
+                    </div>
+                </div>
+
+                [Phase 02]
+                <div class="workflow-item" data-scroll="fade-up">
+                    <div class="workflow-info">
+                        <span class="workflow-num">02</span>
+                        <h3 class="workflow-title">SYNTHESIS</h3>
+                        <p class="workflow-desc">The translation of logic into form. Using modern stacks, I build
+                            scalable systems where frontend elegance meets backend stability. No bloat, just
+                            performance.</p>
+                        <div class="workflow-tags">
+                            <span>DEVELOPMENT</span>
+                            <span>UI/UX SYNTH</span>
+                            <span>CLEAN CODE</span>
+                        </div>
+                    </div>
+                    <div class="workflow-visual">
+                        <div class="blueprint-box">
+                            <div class="grid-lines"></div>
+                            <div class="code-stream">
+                                <div class="stream-line"></div>
+                                <div class="stream-line"></div>
+                                <div class="stream-line"></div>
                             </div>
                         </div>
                     </div>
+                </div>
 
-                    <!-- Phase 02 -->
-                    <div class="workflow-item" data-scroll="fade-up">
-                        <div class="workflow-info">
-                            <span class="workflow-num">02</span>
-                            <h3 class="workflow-title">SYNTHESIS</h3>
-                            <p class="workflow-desc">The translation of logic into form. Using modern stacks, I build
-                                scalable systems where frontend elegance meets backend stability. No bloat, just
-                                performance.</p>
-                            <div class="workflow-tags">
-                                <span>DEVELOPMENT</span>
-                                <span>UI/UX SYNTH</span>
-                                <span>CLEAN CODE</span>
-                            </div>
-                        </div>
-                        <div class="workflow-visual" aria-hidden="true">
-                            <div class="blueprint-box">
-                                <div class="grid-lines"></div>
-                                <div class="code-stream">
-                                    <div class="stream-line"></div>
-                                    <div class="stream-line"></div>
-                                    <div class="stream-line"></div>
-                                </div>
-                            </div>
+                [Phase 03]
+                <div class="workflow-item" data-scroll="fade-up">
+                    <div class="workflow-info">
+                        <span class="workflow-num">03</span>
+                        <h3 class="workflow-title">CALIBRATION</h3>
+                        <p class="workflow-desc">Rigorous testing and optimization. I fine-tune every interaction,
+                            ensuring the final output is not only functional but delivers a premium, friction-less
+                            experience.</p>
+                        <div class="workflow-tags">
+                            <span>REFINEMENT</span>
+                            <span>LOAD SPEEDS</span>
+                            <span>UX POLISH</span>
                         </div>
                     </div>
-
-                    <!-- Phase 03 -->
-                    <div class="workflow-item" data-scroll="fade-up">
-                        <div class="workflow-info">
-                            <span class="workflow-num">03</span>
-                            <h3 class="workflow-title">CALIBRATION</h3>
-                            <p class="workflow-desc">Rigorous testing and optimization. I fine-tune every interaction,
-                                cross-browser detail, and query ensuring a premium, friction-less experience.</p>
-                            <div class="workflow-tags">
-                                <span>REFINEMENT</span>
-                                <span>LOAD SPEEDS</span>
-                                <span>UX POLISH</span>
-                            </div>
-                        </div>
-                        <div class="workflow-visual" aria-hidden="true">
-                            <div class="blueprint-box">
-                                <div class="grid-lines"></div>
-                                <div class="gauge-wrap">
-                                    <div class="gauge-needle"></div>
-                                </div>
+                    <div class="workflow-visual">
+                        <div class="blueprint-box">
+                            <div class="grid-lines"></div>
+                            <div class="gauge-wrap">
+                                <div class="gauge-needle"></div>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
+    -->
 
-        <!-- About Me Section -->
-        <section class="about-me-section" id="about-me">
-            <div class="about-grid" id="about-3d" data-scroll="scale">
-                <div class="about-img-wrap">
-                    <img src="assets/avatar.webp" alt="Jefin Jobi" class="about-portrait" loading="lazy">
-                </div>
-                <div class="about-text-wrap">
-                    <h2 class="about-headline">THE MAN BEHIND</h2>
-                    <h2 class="about-headline">THE LOGIC.</h2>
-                    <div class="about-desc">
-                        <p>I build responsive frontend interfaces, design intuitive UIs, engineer full-stack backend
-                            systems, and shoot photography. I am currently pursuing an <strong>MSc in Computer Science
-                                (Data Analytics)</strong> and serving as the <strong>CSTAR Coordinator</strong> at
-                            Rajagiri College of Social Sciences.</p>
-                        <p>My focus is simple: clean code, structured databases, rigorous QA testing, and striking
-                            editorial design.</p>
-                    </div>
 
-                    <div class="about-metrics">
-                        <div class="metric-item">
-                            <span class="metric-value">4+</span>
-                            <span class="metric-label">FLAGSHIP BUILDS</span>
-                        </div>
-                        <div class="metric-item">
-                            <span class="metric-value">5+</span>
-                            <span class="metric-label">OPEN SOURCE REPOS</span>
-                        </div>
-                        <div class="metric-item">
-                            <span class="metric-value">6</span>
-                            <span class="metric-label">VERIFIED MERITS</span>
-                        </div>
-                    </div>
+    <section class="about-me-section" id="about-me">
+        <div class="about-grid" id="about-3d" data-scroll="scale">
+            <div class="about-img-wrap">
+                <img src="assets/avatar.webp" alt="Jefin Jobi" class="about-portrait" loading="lazy">
+            </div>
+            <div class="about-text-wrap">
+                <h2 class="about-headline" , align="Left">THE MAN BEHIND</h2>
+                <h2 class="about-headline" , align="Left">THE LOGIC.</h2>
+                <div class="about-desc">
+                    <p>I am a Frontend and Full-Stack Developer skilled in React.js, JavaScript (ES6+), Python, Django,
+                        and REST APIs, currently pursuing an MSc in Computer Science (Data Analysis) at Rajagiri
+                        College.</p>
+                    <p>I build full-stack platforms with real-time WebSockets, AI/LLM integration, automated code
+                        evaluation, clean UI/UX design, and efficient relational databases.</p>
                 </div>
             </div>
-        </section>
-    </main>
+        </div>
+    </section>
 
     <!-- Footer -->
     <footer class="massive-footer" id="contact">
-        <div class="footer-top-grid">
-            <h2 class="footer-headline" data-scroll="blur">LET'S CREATE SOMETHING AMAZING</h2>
-
-            <!-- Spinning Badge Component -->
-            <div class="spinning-badge" aria-hidden="true">
-                <svg viewBox="0 0 200 200" class="rotating-text-outer">
-                    <defs>
-                        <path id="circlePathOuter" d="M 100, 100 m -89, 0 a 89,89 0 1,1 178,0 a 89,89 0 1,1 -178,0">
-                        </path>
-                    </defs>
-                    <text>
-                        <textPath href="#circlePathOuter" startOffset="0%" textLength="559"
-                            lengthAdjust="spacingAndGlyphs">• PRODUCT ARCHITECT • WEB CRAFTSMAN • PHOTOGRAPHER </textPath>
-                    </text>
-                </svg>
-                <svg viewBox="0 0 200 200" class="rotating-text-inner">
-                    <defs>
-                        <path id="circlePathInner" d="M 100, 100 m -65, 0 a 65,65 0 1,1 130,0 a 65,65 0 1,1 -130,0">
-                        </path>
-                    </defs>
-                    <text>
-                        <textPath href="#circlePathInner" startOffset="0%" textLength="408"
-                            lengthAdjust="spacingAndGlyphs">• FRONTEND • PYTHON • DESIGNER </textPath>
-                    </text>
-                </svg>
-                <div class="badge-center">JJ</div>
-            </div>
-        </div>
+        <h2 class="footer-headline" data-scroll="blur">LET'S CREATE SOMETHING AMAZING</h2>
 
         <div class="footer-bottom">
             <div class="footer-col">
                 <h4 class="footer-col-title">NETWORK</h4>
                 <ul class="social-list">
-                    <li><a href="https://www.linkedin.com/in/jefin08" target="_blank"
-                            rel="noopener noreferrer">LINKEDIN</a></li>
-                    <li><a href="https://github.com/jefin08" target="_blank" rel="noopener noreferrer">GITHUB</a></li>
-                    <li><a href="assets/Jefin Jobi Resume 2v.pdf" target="_blank"
-                            rel="noopener noreferrer">DOWNLOAD CV</a></li>
+                    <li><a href="https://www.linkedin.com/in/jefinjobi" target="_blank">LINKEDIN</a></li>
+                    <li><a href="https://github.com/jefin08" target="_blank">GITHUB</a></li>
+                    <li><a href="assets/Jefin Jobi Resume.pdf" target="_blank">DOWNLOAD CV</a></li>
                 </ul>
             </div>
 
@@ -753,6 +737,7 @@
                 <h4 class="footer-col-title">INDEX</h4>
                 <ul class="footer-nav-list">
                     <li><a href="#about">ORIGIN</a></li>
+                    <li><a href="#experience">EXPERIENCE</a></li>
                     <li><a href="#expertise">TALENT</a></li>
                     <li><a href="#works">FORGE</a></li>
                     <li><a href="#achievements">HONORS</a></li>
@@ -764,56 +749,72 @@
                 <ul class="footer-nav-list">
                     <li><a href="#publications">PAPERS</a></li>
                     <li><a href="#certifications">MERITS</a></li>
-                    <li><a href="#how-i-work">PROCESS</a></li>
+                    <!-- <li><a href="#how-i-work">PROCESS</a></li> -->
                     <li><a href="#about-me">PERSONA</a></li>
                 </ul>
             </div>
 
-            <div class="footer-contact-wrap">
-                <a href="mailto:jefinjobi11@gmail.com" class="big-email">jefinjobi11@gmail.com</a>
-                <button type="button" class="copy-email-btn" id="copy-email-btn"
-                    data-email="jefinjobi11@gmail.com">COPY EMAIL</button>
-            </div>
+            <a href="mailto:jefinjobi11@gmail.com" class="big-email">jefinjobi11@gmail.com</a>
+        </div>
+
+        <!-- Spinning Badge Component -->
+        <div class="spinning-badge">
+            <svg viewBox="0 0 200 200" class="rotating-text-outer">
+                <defs>
+                    <path id="circlePathOuter" d="M 100, 100 m -89, 0 a 89,89 0 1,1 178,0 a 89,89 0 1,1 -178,0"></path>
+                </defs>
+                <text>
+                    <textPath href="#circlePathOuter" startOffset="0%" textLength="559" lengthAdjust="spacingAndGlyphs">• PRODUCT ARCHITECT • WEB CRAFTSMAN • PHOTOGRAPHER </textPath>
+                </text>
+            </svg>
+            <svg viewBox="0 0 200 200" class="rotating-text-inner">
+                <defs>
+                    <path id="circlePathInner" d="M 100, 100 m -65, 0 a 65,65 0 1,1 130,0 a 65,65 0 1,1 -130,0"></path>
+                </defs>
+                <text>
+                    <textPath href="#circlePathInner" startOffset="0%" textLength="408" lengthAdjust="spacingAndGlyphs">• FRONTEND • PYTHON • DESIGNER </textPath>
+                </text>
+            </svg>
+            <div class="badge-center">JJ</div>
         </div>
     </footer>
 
     <!-- Floating Nav Bar -->
-    <nav class="floating-nav" aria-label="Primary navigation">
+    <nav class="floating-nav">
         <div class="nav-links">
             <a href="#about-me">PERSONA</a>
-            <a href="#how-i-work">PROCESS</a>
+            <!-- <a href="#how-i-work">PROCESS</a> -->
             <a href="#certifications">MERITS</a>
             <a href="#publications">PAPERS</a>
             <a href="#achievements">HONORS</a>
             <a href="#works">FORGE</a>
             <a href="#expertise">TALENT</a>
+            <a href="#experience">EXPERIENCE</a>
             <a href="#about">ORIGIN</a>
         </div>
         <a href="#contact" class="lets-talk-btn">
-            <img src="assets/avatar2.webp" alt="Jefin Avatar" class="nav-avatar" loading="lazy">
+            <img src="assets/avatar2.webp" alt="Avatar" class="nav-avatar" loading="lazy">
             <span class="lets-talk-text">+ LET'S TALK</span>
         </a>
     </nav>
 
     <!-- Scatter Popup Gallery -->
-    <div class="scatter-gallery" id="scatter-gallery" aria-hidden="true">
-        <img class="scatter-img s-img-1" src="" alt="Project preview 1">
-        <img class="scatter-img s-img-2" src="" alt="Project preview 2">
-        <img class="scatter-img s-img-3" src="" alt="Project preview 3">
+    <div class="scatter-gallery" id="scatter-gallery">
+        <img class="scatter-img s-img-1" src="" alt="preview">
+        <img class="scatter-img s-img-2" src="" alt="preview">
+        <img class="scatter-img s-img-3" src="" alt="preview">
     </div>
 
     <!-- Unique Vertical Back to Top -->
     <div class="desktop-nav-side">
-        <div class="custom-scrollbar-container" role="slider" aria-label="Page scroll progress" aria-valuemin="0"
-            aria-valuemax="100" aria-valuenow="0">
+        <div class="custom-scrollbar-container">
             <div class="custom-scrollbar-track">
                 <div class="custom-scrollbar-thumb"></div>
             </div>
         </div>
 
-        <div class="btt-unique" id="back-to-top" role="button" tabindex="0" aria-label="Scroll back to top">
-            <svg viewBox="0 0 24 24" fill="none" class="btt-arrow" xmlns="http://www.w3.org/2000/svg"
-                aria-hidden="true">
+        <div class="btt-unique" id="back-to-top">
+            <svg viewBox="0 0 24 24" fill="none" class="btt-arrow" xmlns="http://www.w3.org/2000/svg">
                 <path d="M6 15L12 9L18 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                     stroke-linejoin="round" />
             </svg>
@@ -824,46 +825,48 @@
         </div>
     </div>
 
+
     <!-- Mobile Scroll Tracker (Left Side) -->
-    <div class="mobile-scroll-container" aria-hidden="true">
+    <div class="mobile-scroll-container">
         <div class="mobile-scroll-track">
             <div class="mobile-scroll-thumb"></div>
         </div>
     </div>
 
     <!-- Mobile FAB Nav (Visible only on Mobile) -->
+
     <div class="mobile-nav-container">
         <div class="mobile-nav-menu" id="mobile-menu">
             <a href="#about-me" class="mobile-menu-item">PERSONA</a>
-            <a href="#how-i-work" class="mobile-menu-item">PROCESS</a>
+            <!-- <a href="#how-i-work" class="mobile-menu-item">PROCESS</a> -->
             <a href="#certifications" class="mobile-menu-item">MERITS</a>
             <a href="#publications" class="mobile-menu-item">PAPERS</a>
             <a href="#achievements" class="mobile-menu-item">HONORS</a>
             <a href="#works" class="mobile-menu-item">FORGE</a>
             <a href="#expertise" class="mobile-menu-item">TALENT</a>
+            <a href="#experience" class="mobile-menu-item">EXPERIENCE</a>
             <a href="#about" class="mobile-menu-item">ORIGIN</a>
             <a href="#contact" class="mobile-menu-item">LET'S TALK</a>
 
             <div class="mobile-menu-socials">
-                <a href="https://www.linkedin.com/in/jefin08" target="_blank" rel="noopener noreferrer"
-                    class="mobile-social-bubble bubble-linkedin" aria-label="LinkedIn">
-                    <i class="devicon-linkedin-plain" aria-hidden="true"></i>
+                <a href="https://www.linkedin.com/in/jefinjobi" target="_blank"
+                    class="mobile-social-bubble bubble-linkedin">
+                    <i class="devicon-linkedin-plain"></i>
                 </a>
-                <a href="https://github.com/jefin08" target="_blank" rel="noopener noreferrer"
-                    class="mobile-social-bubble bubble-github" aria-label="GitHub">
-                    <i class="devicon-github-original" aria-hidden="true"></i>
+                <a href="https://github.com/jefin08" target="_blank" class="mobile-social-bubble bubble-github">
+                    <i class="devicon-github-original"></i>
                 </a>
-                <a href="mailto:jefinjobi11@gmail.com" class="mobile-social-bubble bubble-email" aria-label="Email">
+                <a href="mailto:jefinjobi11@gmail.com" class="mobile-social-bubble bubble-email">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round" aria-hidden="true">
+                        stroke-linejoin="round">
                         <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
                         <polyline points="22,6 12,13 2,6"></polyline>
                     </svg>
                 </a>
-                <a href="assets/Jefin Jobi Resume 2v.pdf" target="_blank" rel="noopener noreferrer"
-                    class="mobile-social-bubble bubble-cv" title="Download CV" aria-label="Download CV">
+                <a href="assets/Jefin Jobi Resume.pdf" target="_blank" class="mobile-social-bubble bubble-cv"
+                    title="Download CV">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round" aria-hidden="true">
+                        stroke-linejoin="round">
                         <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
                         <polyline points="7 10 12 15 17 10"></polyline>
                         <line x1="12" y1="15" x2="12" y2="3"></line>
@@ -872,9 +875,8 @@
             </div>
         </div>
 
-        <div class="mobile-nav-btt" id="mobile-btt" role="button" tabindex="0" aria-label="Back to Top">
-            <svg viewBox="0 0 24 24" fill="none" class="btt-arrow" xmlns="http://www.w3.org/2000/svg"
-                aria-hidden="true">
+        <div class="mobile-nav-btt" id="mobile-btt" aria-label="Back to Top">
+            <svg viewBox="0 0 24 24" fill="none" class="btt-arrow" xmlns="http://www.w3.org/2000/svg">
                 <path d="M6 15L12 9L18 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                     stroke-linejoin="round" />
             </svg>
@@ -884,99 +886,17 @@
             <span class="btt-text">ASCEND</span>
         </div>
 
-        <button class="mobile-nav-toggle" id="mobile-nav-toggle" type="button" aria-label="Toggle Menu"
-            aria-expanded="false" aria-controls="mobile-menu">
+        <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Toggle Menu">
             <div class="toggle-icon">
                 <div class="symbol-plus"></div>
             </div>
         </button>
+
     </div>
 
-    <!-- Project Case-Study Modal -->
-    <div class="editorial-modal" id="project-modal" role="dialog" aria-modal="true"
-        aria-labelledby="modal-project-title" hidden>
-        <div class="editorial-modal-backdrop" data-close-modal></div>
-        <div class="editorial-modal-panel project-modal-panel">
-            <button type="button" class="modal-close-btn" data-close-modal aria-label="Close project modal">&times;</button>
-            <div class="project-modal-grid">
-                <div class="project-gallery-stage">
-                    <div class="project-main-frame">
-                        <img id="modal-project-image" src="" alt="Project screenshot">
-                        <button type="button" class="gallery-arrow prev" id="gallery-prev"
-                            aria-label="Previous screenshot">&#8592;</button>
-                        <button type="button" class="gallery-arrow next" id="gallery-next"
-                            aria-label="Next screenshot">&#8594;</button>
-                        <span class="gallery-counter" id="gallery-counter">01 / 01</span>
-                    </div>
-                    <div class="project-thumbs" id="modal-project-thumbs"></div>
-                </div>
-                <div class="project-modal-info">
-                    <div class="modal-meta-row">
-                        <span id="modal-project-year" class="modal-year">2026</span>
-                        <span id="modal-project-category" class="modal-cat">CATEGORY</span>
-                    </div>
-                    <h3 id="modal-project-title" class="modal-title">PROJECT</h3>
-                    <p id="modal-project-desc" class="modal-desc"></p>
-                    <ul id="modal-project-highlights" class="modal-highlights"></ul>
-                    <div id="modal-project-stack" class="modal-stack"></div>
-                    <div class="modal-actions">
-                        <a id="modal-project-github" href="https://github.com/jefin08" target="_blank"
-                            rel="noopener noreferrer" class="modal-cta">VIEW GITHUB PROFILE ↗</a>
-                    </div>
-                </div>
-            </div>
-        </div>
     </div>
 
-    <!-- Certificate Lightbox Modal -->
-    <div class="editorial-modal" id="cert-modal" role="dialog" aria-modal="true" aria-labelledby="cert-modal-title"
-        hidden>
-        <div class="editorial-modal-backdrop" data-close-modal></div>
-        <div class="editorial-modal-panel cert-modal-panel">
-            <button type="button" class="modal-close-btn" data-close-modal
-                aria-label="Close certificate lightbox">&times;</button>
-            <div class="cert-modal-header">
-                <span id="cert-modal-meta" class="modal-cat">ISSUER · YEAR</span>
-                <h3 id="cert-modal-title" class="cert-modal-title">CERTIFICATE</h3>
-            </div>
-            <div class="cert-modal-frame">
-                <img id="cert-modal-image" src="" alt="Certificate full view">
-            </div>
-        </div>
-    </div>
-
-    <!-- Publication Record Modal -->
-    <div class="editorial-modal" id="pub-modal" role="dialog" aria-modal="true" aria-labelledby="pub-modal-title"
-        hidden>
-        <div class="editorial-modal-backdrop" data-close-modal></div>
-        <div class="editorial-modal-panel pub-modal-panel">
-            <button type="button" class="modal-close-btn" data-close-modal
-                aria-label="Close publication details">&times;</button>
-            <div class="modal-meta-row">
-                <span class="modal-year">2024</span>
-                <span class="modal-cat">// CONFERENCE PAPER PRESENTATION</span>
-            </div>
-            <h3 id="pub-modal-title" class="modal-title">INNOVATIONS IN GREEN TECHNOLOGY: PAVING THE WAY FOR A
-                SUSTAINABLE FUTURE</h3>
-            <p class="modal-desc">Presented at the <strong>Fourth International Conference on Modern Computing Trends
-                    and Technology (ICMCTT-IV)</strong>, 2024. Explores sustainable computing architectures, energy-aware
-                software design, and emerging green technologies driving environmentally responsible digital
-                infrastructure.</p>
-            <div class="pub-citation-box">
-                <span class="citation-label">CITATION RECORD</span>
-                <p id="pub-citation-text">Jobi, J. (2024). "Innovations in Green Technology: Paving the Way for a
-                    Sustainable Future." Fourth International Conference on Modern Computing Trends and Technology
-                    (ICMCTT-IV).</p>
-            </div>
-            <div class="modal-actions">
-                <button type="button" class="modal-cta" id="copy-citation-btn">COPY CITATION</button>
-            </div>
-        </div>
-    </div>
-
-    <!-- Toast Notification -->
-    <div class="editorial-toast" id="toast" role="status" aria-live="polite"></div>
-
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
     <script src="script.js"></script>
 </body>
 
